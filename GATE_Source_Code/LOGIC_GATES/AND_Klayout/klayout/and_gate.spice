@@ -1,0 +1,10 @@
+** sch_path: /foss/designs/APIC/AND_Gate/and_gate.sch
+.subckt and_gate Vdd in1 out in2 Vss
+*.PININFO in1:I out:O Vdd:I Vss:I in2:I
+M3 net1 in2 Vdd Vdd pfet_03v3 L=0.28u W=2.00u nf=1
+M1 net1 in1 net2 Vss nfet_03v3 L=1.00u W=0.42u nf=1
+M2 net1 in1 Vdd Vdd pfet_03v3 L=0.28u W=2.00u nf=1
+M4 net2 in2 Vss Vss nfet_03v3 L=1.00u W=0.42u nf=1
+M5 out net1 Vdd Vdd pfet_03v3 L=0.28u W=2.00u nf=1
+M6 out net1 Vss Vss nfet_03v3 L=1.00u W=0.42u nf=1
+.ends
